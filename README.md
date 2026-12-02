@@ -50,5 +50,5 @@ Run `locust -f tests/load/locustfile.py --host http://localhost:8001` against Do
 2. **Heuristic NER Fallback:** If `presidio-analyzer` + spaCy models are not installed, `PIIRedactor` falls back to regex + title-cased name context heuristics, which will miss untagged names.
 3. **Heuristic Injection Filter:** Regex + zero-width detection catches known prompt-injection patterns fast, but determined adversarial paraphrases require a dedicated ML classifier or LLM guard model.
 
-## 60-Second Interview Explanation
+## Explanation
 > "I built AegisRAG, an enterprise-style RAG system designed around OWASP LLM security. Before any document is chunked or embedded, a two-layer PII redactor masks emails, SSNs, keys, and person names so private data never enters vector space. Next, a semantic chunker splits text by meaning shifts rather than fixed character windows, and an injection filter quarantines any chunk containing instruction overrides—keeping poisoned chunks out of the persistent FAISS `IndexFlatIP` index while logging everything to PostgreSQL. Ingestion runs asynchronously on a bounded `asyncio.Queue` with retry and audit endpoints, compliance teams review quarantined chunks in Django Admin, every query answer includes chunk-level citations, and a Ragas CI gate blocks merges if faithfulness, relevance, or recall fall below threshold."
