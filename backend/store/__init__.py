@@ -1,0 +1,1 @@
+"""Store Django app package."""

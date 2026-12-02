@@ -1,27 +1,11 @@
-# Secrets & local environment (NEVER commit .env!)
 .env
 .env.*
 !.env.example
-
-# Python virtualenvs & caches
 .venv/
 venv/
 __pycache__/
 *.py[cod]
-*.egg-info/
-.pytest_cache/
-.ruff_cache/
-.mypy_cache/
-.coverage
-
-# Local FAISS index & Django sqlite fallback
-data/
-admin_portal/*.sqlite3
-
-# Node / React dashboard
-dashboard/node_modules/
-dashboard/dist/
-
-# OS / IDE
+backend/db.sqlite3
+frontend/node_modules/
+frontend/dist/
 .DS_Store
-Thumbs.db
