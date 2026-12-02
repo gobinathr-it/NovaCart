@@ -1,0 +1,10 @@
+.git
+.venv
+.env
+.env.*
+__pycache__
+.pytest_cache
+.ruff_cache
+data
+dashboard/node_modules
+dashboard/dist

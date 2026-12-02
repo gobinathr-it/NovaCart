@@ -1,0 +1,1 @@
+"""Documents admin app package."""
